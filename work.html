@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css?v=16">
+  <link rel="stylesheet" href="assets/css/style.css?v=18">
   <script>document.documentElement.classList.add("js");</script>
-  <script defer src="assets/js/main.js?v=10"></script>
+  <script defer src="assets/js/main.js?v=11"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -25,6 +25,7 @@
           <li><a href="about.html">About</a></li>
           <li class="has-sub"><a href="work.html" aria-current="page">Design Projects</a>
             <ul class="subnav">
+              <li><a href="digital-health.html">Digital health: Amicus</a></li>
               <li><a href="philaetube.html">PhilaeTube case study</a></li>
             </ul>
           </li>
@@ -40,10 +41,11 @@
     <section class="hero" aria-labelledby="page-title" style="padding-bottom:2rem">
       <div class="wrap">
         <p class="label">Design projects</p>
-        <h1 id="page-title">Things I've built, and who I built them with</h1>
-        <p class="lede">These are grouped by the kind of problem they address. For each one, I've noted my role, my collaborators, and what we learned.</p>
+        <h1 id="page-title">Things I have built, and who I built them with</h1>
+        <p class="lede">These are grouped by the kind of problem they address. For each one, I have noted my role, my collaborators, and what we learned.</p>
         <nav aria-label="Project groups" style="margin-top:1.5rem">
           <ul class="tags">
+            <li><a href="#digital-health">Digital health</a></li>
             <li><a href="#devices">Senior design</a></li>
             <li><a href="#idea-lab">IDEA Lab</a></li>
             <li><a href="#industry">Industry R&amp;D</a></li>
@@ -54,11 +56,48 @@
       </div>
     </section>
 
+    <!-- ============ DIGITAL HEALTH ============ -->
+    <section class="section section--tint" id="digital-health" aria-labelledby="dh-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="label">01 · Digital health</p>
+          <h2 id="dh-title">Amicus</h2>
+        </div>
+
+        <article class="project" id="amicus" aria-labelledby="amicus-title">
+          <div class="project-media">
+            <figure>
+              <video class="demo-video" autoplay muted loop playsinline preload="auto" width="524" height="960"
+                     poster="assets/img/amicus-poster.jpg"
+                     aria-label="Demo of Amicus: a text conversation where Amicus sets up a patient's wound care plan.">
+                <source src="assets/video/amicus-demo.mp4?v=2" type="video/mp4">
+                <a href="assets/video/amicus-demo.mp4">Watch the Amicus demo</a>
+              </video>
+              <figcaption><span class="fig">Demo</span>Amicus, shown with sample data.</figcaption>
+            </figure>
+          </div>
+          <div>
+            <img class="project-logo" src="assets/img/logos/molnlycke.png" width="480" height="233" alt="In partnership with Mölnlycke Health Care">
+            <p class="meta">MED 273: Biodesign for Digital Health · Stanford Biodesign · Autumn 2026</p>
+            <h3 id="amicus-title">Amicus: an AI wound care companion that lives in patients' texts</h3>
+            <ul class="tags" aria-label="Threads"><li>Digital health</li><li class="t-med">Medicine</li></ul>
+            <dl class="facts">
+              <dt>Problem</dt><dd>Patients with chronic wounds see the clinic about 30 minutes a week. The other 167½ hours, they are on their own, and that is when a wet dressing turns into an infection and an ER visit.</dd>
+              <dt>What we built</dt><dd>A proactive text companion, with no app to download, that walks patients through dressing changes, handles supplies and rides, and flags problems to the care team early.</dd>
+              <dt>Evidence</dt><dd>30 hours in the Stanford Wound Clinic, 21 interviews, and 37 customer voice entries traced to six must-haves.</dd>
+              <dt>My role</dt><dd>Point person for Mölnlycke. I interviewed clinicians and led parts of our needs research.</dd>
+            </dl>
+            <a class="btn" href="digital-health.html">Learn more about Amicus</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- ============ CLINICAL DEVICES ============ -->
     <section class="section" id="devices" aria-labelledby="devices-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="label">01 · Senior design</p>
+          <p class="label">02 · Senior design</p>
           <h2 id="devices-title">PhilaeTube</h2>
         </div>
 
@@ -75,7 +114,7 @@
             <h3 id="pt-title">PhilaeTube: a chest tube dislodgment prevention system</h3>
             <ul class="tags" aria-label="Threads"><li>Engineering</li><li class="t-med">Medicine</li></ul>
             <dl class="facts">
-              <dt>Problem</dt><dd>Chest tubes in critical care patients are often dislodged, which can cause tension pneumothorax, hemothorax, and infection. Sutures alone don't reliably keep them in place.</dd>
+              <dt>Problem</dt><dd>Chest tubes in critical care patients are often dislodged, which can cause tension pneumothorax, hemothorax, and infection. Sutures alone do not reliably keep them in place.</dd>
               <dt>My role</dt><dd>I coordinated with WISER during need-finding, then became design lead for the one-way valve at the breakaway joint. I wrote its specifications, risk analysis, and V&amp;V plan.</dd>
               <dt>Approach</dt><dd>We started with ethnography and task analysis, then built low-resolution prototypes, then PLA and resin prints. After informal testing showed retrograde flow, I proposed a laser-cut silicone valve sewn in place.</dd>
               <dt>With</dt><dd>My senior design team, including A. Kulkarni, R. Deepak, and M. Sun.</dd>
@@ -93,7 +132,7 @@
     <section class="section section--tint" id="idea-lab" aria-labelledby="idea-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="label">02 · IDEA Lab</p>
+          <p class="label">03 · IDEA Lab</p>
           <h2 id="idea-title">Innovation and Design Engineering Acceleration Lab</h2>
           <p>University of Pittsburgh Swanson School of Engineering · Innovation, Product Design &amp; Entrepreneurship Intern, Jan – Aug 2023 · Product Design Engineer, Sep 2023 – May 2026</p>
         </div>
@@ -120,7 +159,7 @@
               <dt>Built with</dt><dd>Silicone and resin molding, and CAD.</dd>
               <dt>Mentor</dt><dd>Dr. Natan Cramer, Assistant Professor of Pediatrics at UPMC Children's Hospital of Pittsburgh.</dd>
               <dt>Outcome</dt><dd>We passed the final prototype to Dr. Cramer to train the incoming class of residents in Fall 2023, with a plan to revise it based on their feedback.</dd>
-              <dt>Leading it</dt><dd>A week in, Dr. Cramer revised our project plan. Instead of letting confusion grow, I talked with him and with each teammate, then redistributed tasks so they built on work we'd already done. With Dr. Cramer, I defined clear deliverables, and I set up a roadmap with milestones and a weekly design review.</dd>
+              <dt>Leading it</dt><dd>A week in, Dr. Cramer revised our project plan. Instead of letting confusion grow, I talked with him and with each teammate, then redistributed tasks so they built on work we had already done. With Dr. Cramer, I defined clear deliverables, and I set up a roadmap with milestones and a weekly design review.</dd>
               <dt>Lessons</dt><dd>Working with a clinician and his residents meant explaining our ideas clearly to people outside engineering. That pushed me to widen my frame of reference and develop interpersonal skills alongside technical ones.</dd>
             </dl>
             <p>We later wrote up the project as a case study poster, <em>"An Xploration into Interdisciplinary Making Outcomes of XProjects,"</em> with Sarah Shegogue, Kim Pettersen, Dr. Natan Cramer, and William M. Hinson. <a href="#xprojects">More on that</a>.</p>
@@ -157,7 +196,7 @@
               <dt>Goal</dt><dd>Develop a foldable epidural lead that could be placed through a smaller incision.</dd>
               <dt>Mentor</dt><dd>Dr. Trent Emerick, anesthesiologist at Falk Clinic.</dd>
               <dt>My role</dt><dd>I created CAD models for the foldable lead and welded it from nitinol.</dd>
-              <dt>Accepted</dt><dd><em>Nitinol-Based Foldable Epidural Lead Array System for Spinal Cord Stimulation Therapy</em> was accepted for a poster at the 2023 Biomedical Engineering Society (BMES) Annual Meeting in Seattle. I wasn't able to present it.</dd>
+              <dt>Accepted</dt><dd><em>Nitinol-Based Foldable Epidural Lead Array System for Spinal Cord Stimulation Therapy</em> was accepted for a poster at the 2023 Biomedical Engineering Society (BMES) Annual Meeting in Seattle. I was not able to present it.</dd>
             </dl>
           </div>
         </article>
@@ -258,7 +297,7 @@
     <section class="section" id="industry" aria-labelledby="industry-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="label">03 · Industry R&amp;D</p>
+          <p class="label">04 · Industry R&amp;D</p>
           <h2 id="industry-title">Engineering inside a device company</h2>
         </div>
 
@@ -300,7 +339,7 @@
     <section class="section section--tint" id="research" aria-labelledby="research-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="label">04 · Research</p>
+          <p class="label">05 · Research</p>
           <h2 id="research-title">Questions worth measuring</h2>
         </div>
 
@@ -340,7 +379,7 @@
             <ul class="tags" aria-label="Threads"><li class="t-med">Medicine</li><li>Research</li></ul>
           </div>
           <div>
-            <p>I'm a co-author on research into how trauma affects patients with sickle cell disease, including two abstracts in <em>Blood</em>. One asks whether patients with both sickle cell disease and traumatic brain injury have worse long-term functional outcomes than patients with TBI alone, using national cohort data from the All of Us Research Program. The other looks at whether the shock index predicts an earlier vaso-occlusive crisis after trauma. <a href="#publications">See publications</a>.</p>
+            <p>I am a co-author on research into how trauma affects patients with sickle cell disease, including two abstracts in <em>Blood</em>. One asks whether patients with both sickle cell disease and traumatic brain injury have worse long-term functional outcomes than patients with TBI alone, using national cohort data from the All of Us Research Program. The other looks at whether the shock index predicts an earlier vaso-occlusive crisis after trauma. <a href="#publications">See publications</a>.</p>
           </div>
         </article>
       </div>
@@ -349,7 +388,7 @@
     <section class="section" id="publications" aria-labelledby="pubs-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="label">05 · Publications &amp; presentations</p>
+          <p class="label">06 · Publications &amp; presentations</p>
           <h2 id="pubs-title">Writing and talks</h2>
         </div>
         <h3 class="label">Publications</h3>

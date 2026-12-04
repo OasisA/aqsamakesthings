@@ -492,3 +492,38 @@ figcaption .fig { color: var(--accent); font-weight: 600; margin-right: 0.35em; 
 .tool-chips li:hover { border-color: var(--accent); transform: translateY(-2px); }
 @media (max-width: 860px) { .tools-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .tool-cards img, .tool-chips li { transition: none; } .tool-cards li:hover img, .tool-chips li:hover { transform: none; } }
+
+/* Project demo video (portrait screen recording) */
+.demo-video { display: block; width: 100%; max-width: 20rem; height: auto; margin-inline: auto; border-radius: 1rem; background: var(--rule); }
+.project-media figure:has(.demo-video) figcaption { text-align: center; }
+
+/* Digital health case study */
+.facts dd.partner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+.partner img, .partner-logo { height: 2rem; width: auto; }
+.week-bar { margin: 2rem 0; }
+.week-bar-track { height: 1.1rem; border-radius: 999px; background: var(--paper-2); border: 1px solid var(--rule); overflow: hidden; }
+.week-bar-track span { display: block; height: 100%; width: max(0.3%, 4px); background: var(--accent); }
+.week-bar figcaption { display: flex; justify-content: space-between; gap: 1rem; margin-top: 0.5rem; font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
+.week-bar figcaption span:first-child { color: var(--accent); font-weight: 600; }
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; margin: 2rem 0; }
+.stat-row > div { padding: 1.1rem 1.2rem; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--paper-2); }
+.stat-row dt { font-family: var(--sans); font-size: var(--step-2); font-weight: 600; line-height: 1.1; color: var(--accent); margin-bottom: 0.4rem; }
+.stat-row--small dt { font-size: var(--step-1); }
+.stat-row dd { margin: 0; font-size: 0.98rem; }
+.themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.themes blockquote { margin: 0; padding: 1.1rem 1.2rem; border-left: 3px solid var(--accent); background: var(--paper-2); border-radius: 0 var(--radius) var(--radius) 0; }
+.themes h3 { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 0.5rem; }
+.themes p { font-style: italic; font-size: var(--step-1); margin: 0 0 0.5rem; }
+.themes footer { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); }
+.need { margin-top: 2rem; padding: 1.25rem 1.4rem; border: 1px solid var(--accent); border-radius: var(--radius); }
+.need p:last-child { font-size: var(--step-1); margin: 0.25rem 0 0; }
+.table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+.musts { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 34rem; }
+.musts th, .musts td { text-align: left; vertical-align: top; padding: 0.75rem 0.8rem; border-bottom: 1px solid var(--rule); }
+.musts thead th { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.musts tbody th { font-family: var(--sans); font-weight: 600; white-space: nowrap; }
+.musts td:last-child { font-family: var(--sans); font-weight: 600; color: var(--accent); }
+.split-media { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; margin-top: 1.5rem; }
+.split-media .features { grid-template-columns: 1fr; }
+@media (max-width: 700px) { .split-media { grid-template-columns: 1fr; } }
+.project-logo { display: block; height: 2.25rem; width: auto; margin-bottom: 1rem; }

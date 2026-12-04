@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amicus · Digital health · aqsamakesthings</title>
+  <meta name="description" content="Case study: Amicus, an AI wound care companion that lives in patients' texts. Stanford Biodesign for Digital Health (MED 273), Autumn 2026, with industry partner Mölnlycke Health Care.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css?v=18">
+  <script>document.documentElement.classList.add("js");</script>
+  <script defer src="assets/js/main.js?v=11"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html" aria-label="aqsamakesthings, home">aqsa<span>makes</span>things</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-sub is-section"><a href="work.html">Design Projects</a>
+            <ul class="subnav">
+              <li><a href="digital-health.html" aria-current="page">Digital health: Amicus</a></li>
+              <li><a href="philaetube.html">PhilaeTube case study</a></li>
+            </ul>
+          </li>
+          <li><a href="community.html">Community</a></li>
+          <li><a href="making.html">For the love of making</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="case-hero">
+      <div class="wrap">
+        <p class="label"><a href="work.html">Design Projects</a> / Digital health</p>
+        <h1>Amicus</h1>
+        <p class="subtitle">An AI wound care companion that lives in patients' texts</p>
+        <dl class="facts" style="max-width:52rem">
+          <dt>Context</dt><dd>MED 273: Biodesign for Digital Health, Stanford Biodesign. Autumn 2026.</dd>
+          <dt>Industry partner</dt><dd class="partner"><img src="assets/img/logos/molnlycke.png" width="480" height="233" alt="Mölnlycke Health Care"><span>John Tengler, Melissa Bailey, and Daniel Bünger von Wurmb</span></dd>
+          <dt>My role</dt><dd>Point person for Mölnlycke. I interviewed wound care clinicians, logged our interview quotes into the team's needs workbook, and led secondary research on digital wound care and caregiver burden.</dd>
+          <dt>Team</dt><dd>Peter Lu, Mason Condello, Linshi Furgerson, William Rojas-Carabali, and Charles Chen.</dd>
+        </dl>
+      </div>
+    </header>
+
+    <div class="wrap case-layout" style="padding-top:3rem">
+      <nav class="toc" aria-label="On this page">
+        <ol>
+          <li><a href="#gap">The gap</a></li>
+          <li><a href="#heard">What we saw and heard</a></li>
+          <li><a href="#musts">From evidence to must-haves</a></li>
+          <li><a href="#amicus">Amicus</a></li>
+          <li><a href="#model">Who pays</a></li>
+          <li><a href="#next">What is next</a></li>
+        </ol>
+      </nav>
+
+      <div>
+        <section class="case-section" id="gap" aria-labelledby="gap-h">
+          <p class="label">01</p>
+          <h2 id="gap-h">Wound care is episodic. Wound healing is continuous.</h2>
+          <p>A patient with a chronic wound sees the clinic for about 30 minutes a week. For the 10.5 million people on Medicare living with a chronic wound, the other 167½ hours are theirs alone.</p>
+
+          <figure class="week-bar" aria-label="One 30-minute clinic visit out of 168 hours in a week">
+            <div class="week-bar-track"><span></span></div>
+            <figcaption><span>One 30-minute visit</span><span>168 hours in a week</span></figcaption>
+          </figure>
+
+          <dl class="stat-row">
+            <div><dt>1 in 3</dt><dd>leg ulcers heal within a year.</dd></div>
+            <div><dt>78%</dt><dd>of patients misunderstand their home care instructions, and 80% of them do not realize it.</dd></div>
+            <div><dt>4 in 10</dt><dd>leg ulcers become infected.</dd></div>
+          </dl>
+        </section>
+
+        <section class="case-section" id="heard" aria-labelledby="heard-h">
+          <p class="label">02</p>
+          <h2 id="heard-h">What we saw and heard</h2>
+          <dl class="stat-row stat-row--small">
+            <div><dt>30 hrs</dt><dd>in the Stanford Wound Clinic, seeing 20+ patients.</dd></div>
+            <div><dt>21</dt><dd>interviews with wound care clinicians, nurse practitioners, administrators, home health NPs, and caregivers.</dd></div>
+            <div><dt>37</dt><dd>customer voice entries traced to needs and requirements.</dd></div>
+          </dl>
+          <p>In clinic we kept seeing the same chain: <strong>a wet dressing → infection → IV antibiotics → surgical debridement.</strong> Three themes came up in almost every interview.</p>
+          <div class="themes">
+            <blockquote><h3>They are on their own</h3><p>"Hey, I don't have anybody."</p><footer>Patients, as described by a wound care physician</footer></blockquote>
+            <blockquote><h3>They do not know what they do not know</h3><p>"We put some pink thing on there."</p><footer>A patient's family, as described by a vascular surgeon</footer></blockquote>
+            <blockquote><h3>The clinic cannot absorb more</h3><p>"I have 15 charts I haven't even closed yet."</p><footer>A wound clinic physician, between patients</footer></blockquote>
+          </div>
+          <p>The published evidence matched. Only 22% of family caregivers who perform medical tasks receive formal training, and in one study, patients took just 35% of their daily steps in their prescribed offloading boot.</p>
+          <div class="need">
+            <p class="label">Need statement</p>
+            <p>A way to improve end-to-end wound monitoring and management in patients with peripheral vascular disease to reduce healing time.</p>
+          </div>
+        </section>
+
+        <section class="case-section" id="musts" aria-labelledby="musts-h">
+          <p class="label">03</p>
+          <h2 id="musts-h">From evidence to must-haves</h2>
+          <p>Every must-have traces back to published research or our interviews. In the needs workbook, those turned into 13 user stories and 52 prioritized requirements, 29 of them must-haves.</p>
+          <div class="table-wrap">
+            <table class="musts">
+              <thead><tr><th scope="col">Criterion</th><th scope="col">Why</th><th scope="col">Target</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Efficacy</th><td>In one cohort, messaging-based remote care was linked to higher foot ulcer healing: 88% vs. 64%.</td><td>40% shorter time to healing</td></tr>
+                <tr><th scope="row">Cost</th><td>Appointment and travel costs were a barrier in 4 of 6 studies of chronic wound patients.</td><td>$0 added patient cost</td></tr>
+                <tr><th scope="row">Safety</th><td>29% of actions people took on voice assistant medical advice could have caused harm.</td><td>HIPAA-compliant; no inaccurate advice</td></tr>
+                <tr><th scope="row">Patient experience</th><td>"Patients generally understand or retain about 30% of what you tell them." (wound clinic co-director)</td><td>PEMAT and SUS scores ≥ 70</td></tr>
+                <tr><th scope="row">Clinic experience</th><td>"We might need a full-time person just to be checking and responding." (wound clinic co-director)</td><td>No added review time per patient</td></tr>
+                <tr><th scope="row">Access</th><td>78% of U.S. adults 65 and older own a smartphone.</td><td>0 additional devices</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="case-section" id="amicus" aria-labelledby="amicus-h">
+          <p class="label">04</p>
+          <h2 id="amicus-h">Amicus</h2>
+          <div class="split-media">
+            <figure>
+              <video class="demo-video" autoplay muted loop playsinline preload="auto" width="524" height="960"
+                     poster="assets/img/amicus-poster.jpg"
+                     aria-label="Demo of Amicus: a text conversation where Amicus sets up a patient's wound care plan.">
+                <source src="assets/video/amicus-demo.mp4?v=2" type="video/mp4">
+                <a href="assets/video/amicus-demo.mp4">Watch the Amicus demo</a>
+              </video>
+              <figcaption><span class="fig">Demo</span>Amicus, shown with sample data.</figcaption>
+            </figure>
+            <ul class="features">
+              <li><strong>Lives in your texts.</strong> SMS, WhatsApp, or WeChat. No app to download and no new device.</li>
+              <li><strong>End-to-end support.</strong> Check-ins, dressing-change walkthroughs, supply reorders, appointments, and rides.</li>
+              <li><strong>Proactive.</strong> It reaches out first, before a wet dressing becomes an ER visit.</li>
+              <li><strong>Safe by design.</strong> No diagnosis. When something looks wrong, the care team gets a short summary.</li>
+            </ul>
+          </div>
+          <figure class="figure-wide" style="margin:2rem 0">
+            <img class="on-white" src="assets/img/am-paths.jpg?v=2" width="1400" height="612" loading="lazy" decoding="async"
+                 alt="Storyboard of one patient's two days with Amicus, from a rain alert to a same-day nurse visit, above two timelines: with Amicus the wound heals; without it, a wet dressing leads to infection, an ER visit, and surgical debridement.">
+            <figcaption><span class="fig">Fig. 2</span>The same patient, two possible paths: with Amicus, problems are caught the same day; without it, they end in the ER.</figcaption>
+          </figure>
+          <div class="figure-row" style="--cols:2">
+            <figure>
+              <img class="on-white" src="assets/img/am-support.jpg" width="1400" height="787" loading="lazy" decoding="async"
+                   alt="Diagram of Amicus at the center of its features: check-ins, dressing-change demos, care team summaries, appointment scheduling, rides, supply reorders, and weather reminders.">
+              <figcaption><span class="fig">Fig. 3</span>Everything Amicus supports, from check-ins to rides.</figcaption>
+            </figure>
+            <figure>
+              <img class="on-white" src="assets/img/am-landscape.jpg" width="1400" height="787" loading="lazy" decoding="async"
+                   alt="A two-by-two chart from reactive to proactive and clinician-focused to patient-focused. Existing wound apps and AI inbox tools sit on the reactive or clinician side; Amicus sits in the proactive, patient-focused corner.">
+              <figcaption><span class="fig">Fig. 4</span>Existing tools focus on photos, measurement, and inbox triage. Amicus is proactive and patient-focused.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="model" aria-labelledby="model-h">
+          <p class="label">05</p>
+          <h2 id="model-h">Who pays</h2>
+          <p>The systems that pay for wound complications pay Amicus to prevent them. Patients pay nothing.</p>
+          <dl class="stat-row">
+            <div><dt>$11,000+</dt><dd>extra Medicare cost per year for a patient with a diabetic foot ulcer.</dd></div>
+            <div><dt>$13,000+</dt><dd>for a single hospital admission for a foot ulcer.</dd></div>
+            <div><dt>$40–60</dt><dd>per enrolled patient per month, partly tied to outcomes. It pays for itself if Amicus prevents about 7% of wound admissions.</dd></div>
+          </dl>
+          <p>The first buyers would be integrated systems like Kaiser Permanente and the VA, then Medicare Advantage plans and ACOs, starting with a paid pilot in one wound clinic.</p>
+        </section>
+
+        <section class="case-section" id="next" aria-labelledby="next-h">
+          <p class="label">06</p>
+          <h2 id="next-h">What is next</h2>
+          <ul class="features">
+            <li><strong>Does it improve healing?</strong> A small feasibility pilot, then a comparative study.</li>
+            <li><strong>Is it safe?</strong> Clinician-reviewed scenario testing of advice and escalation.</li>
+            <li><strong>Will patients engage?</strong> Usability testing with patients and caregivers.</li>
+            <li><strong>Will buyers pay?</strong> Buyer interviews and ROI modeling.</li>
+          </ul>
+          <p>The biggest lesson for me: more technology is not always better. Patients already carry heavy cognitive and logistical loads, so the right tool might be a text message they already know how to answer.</p>
+          <p class="muted" style="font-size:0.95rem">Thanks to the teaching team, Aydin Zahedivash, Oliver Aalami, and Michelle de Haaff; our Mölnlycke mentors; and the Stanford Wound Clinic and the patients and clinicians who shared their stories.</p>
+          <p style="margin-top:2.5rem"><a class="arrow-link" href="work.html#amicus">Back to all design projects</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Aqsa Owais. Medical student, not a licensed physician.</p>
+      <ul>
+        <li><a href="mailto:aqsa.owais.nj@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/aqsa-owais/">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/aqsamakesthings/">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

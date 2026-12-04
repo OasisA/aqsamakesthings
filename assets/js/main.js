@@ -196,6 +196,16 @@
     });
   }
 
+
+  // Demo videos: autoplay on loop; stay paused with controls if reduced motion is requested
+  document.querySelectorAll("video.demo-video").forEach(function (v) {
+    v.muted = true;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      v.removeAttribute("autoplay"); v.pause(); v.controls = true; return;
+    }
+    var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; });
+  });
+
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
