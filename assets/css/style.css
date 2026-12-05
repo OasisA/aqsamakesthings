@@ -529,3 +529,6 @@ figcaption .fig { color: var(--accent); font-weight: 600; margin-right: 0.35em; 
 .project-logo { display: block; height: 2.25rem; width: auto; margin-bottom: 1rem; }
 .demo-video--wide { max-width: none; border-radius: var(--radius); }
 .project-media figure:has(.demo-video--wide) figcaption { text-align: left; }
+.section-logo { display: block; height: clamp(2rem, 4vw, 2.75rem); width: auto; margin: 0.35rem 0 0.25rem; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .section-logo { filter: brightness(0) invert(0.92); } }
+:root[data-theme="dark"] .section-logo { filter: brightness(0) invert(0.92); }
