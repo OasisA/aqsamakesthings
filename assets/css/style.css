@@ -527,3 +527,5 @@ figcaption .fig { color: var(--accent); font-weight: 600; margin-right: 0.35em; 
 .split-media .features { grid-template-columns: 1fr; }
 @media (max-width: 700px) { .split-media { grid-template-columns: 1fr; } }
 .project-logo { display: block; height: 2.25rem; width: auto; margin-bottom: 1rem; }
+.demo-video--wide { max-width: none; border-radius: var(--radius); }
+.project-media figure:has(.demo-video--wide) figcaption { text-align: left; }
